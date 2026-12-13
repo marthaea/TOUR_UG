@@ -1,7 +1,7 @@
 /* Responsive Styles */
 @media (max-width: 768px) {
     body {
-        padding-top: 60px; /* Smaller header on mobile */
+        padding-top: 0;
     }
     
     /* Ensure mobile menus don't interfere with scrolling */
@@ -13,7 +13,7 @@
 
 @media (max-width: 576px) {
     body {
-        padding-top: 50px; /* Even smaller header */
+        padding-top: 0;
     }
 }
 @media (max-width: 1200px) {
