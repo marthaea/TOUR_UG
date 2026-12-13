@@ -825,3 +825,14 @@ a:focus-visible, button:focus-visible, .form-control:focus, .mail_text:focus, .m
 /* Category circles: keep longer words inside the circle */
 .icons_main .food_text { font-size: 13px; margin: 0; text-align: center; word-break: break-word; padding: 0 6px; }
 .footer_logo { margin-bottom: 16px; }
+
+/* WhatsApp enquiry note, shown under the button that opened WhatsApp */
+.wa_note {
+  color: #288f1f;
+  font-size: 15px;
+  margin: 12px 0 0;
+  width: 100%;
+  text-align: center;
+}
+.banner_section2 .wa_note { color: #1f6e18; font-weight: 600; }
+.directory_section2 .col-sm-6 { margin-bottom: 30px; }
